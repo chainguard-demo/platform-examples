@@ -7,6 +7,7 @@ This repo holds a number of example apps demonstrating integrations with Chaingu
 - [AWS Auth Example](./aws-auth/) - demonstrates configuration of an AWS assumable Chainguard identity, as well as calling the Chainguard API from a Lambda function
 - [Tag History Example](./tag-history/) - demonstrates how to use the Chainguard API to track tag history for images in a registry
 - [Image Diff Example](./image-diff/) - demonstrates how to use the Chainguard API to compare images in a registry
+- [Java exploit shields: Java4Shell test program](./java-exploit-shields/) - checks whether a JVM is exposed to CVE-2026-114938, and whether its exploit shield blocks it
 
 > [!NOTE]
 > These examples are intended to be used as a reference for building your own Chainguard platform integrations.
